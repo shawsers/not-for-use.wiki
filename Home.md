@@ -2,4 +2,6 @@
 
 Welcome to the random wiki!
 
-```kubectl get pods```
+```
+kubectl get pods
+```
